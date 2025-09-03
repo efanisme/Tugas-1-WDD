@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+
+  <!-- Google Font Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      background-color: #f8f7f3;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .profile-pic {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      margin: 20px auto;
+    }
+
+  
+    .description-box {
+      background-color: #0058af;
+      border-radius: 20px; 
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .description {
+      font-weight: 400;
+      font-size: 18px;
+      text-align: center;
+      margin: 0;
+      color:#ffffff
+    }
+
+    .info-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      margin: 20px 0;
+    }
+
+    .hobbies-section {
+      width: 45%;
+      text-align: left;  
+    }
+
+    .contact-section {
+      width: 45%;
+      text-align: right; 
+    }
+
+    .hobbies {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .hobbies li {
+      margin: 5px 0;
+    }
+
+    .contact-section p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        background-color: #2c3e50;
+        color: #ecf0f1;
+      }
+
+      .container {
+        padding: 10px;
+      }
+
+      .profile-pic {
+        width: 150px;
+        height: 150px;
+      }
+
+      .description-box {
+        padding: 15px;
+      }
+
+      .description, .hobbies li, .contact-section p {
+        font-size: 16px;
+      }
+
+      .info-section {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hobbies-section, .contact-section {
+        width: 100%;
+        text-align: center;  /* teks center di mobile */
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 style="color: #0058af;">About Me</h1>
+    <img src="images/profile.jpeg" alt="Foto Profil" class="profile-pic">
+
+    <!-- Kotak di belakang description -->
+    <div class="description-box">
+      <p class="description">
+        Halo, Nama saya Stefanus Wicaksono, panggil Efan aja ya! <br>
+        Btw, saya seorang mahasiswa dari prodi Desain Interaktif. Saya suka desain UI/UX, desain grafis, dan juga desain 3D. <br>
+        Saya ingin terus berkarya dengan melakukan hal yang saya suka <3
+      </p>
+    </div>
+
+    <!-- Hobi dan Kontak sejajar -->
+    <div class="info-section">
+      <div class="hobbies-section">
+        <h2>Hobi</h2>
+        <ul class="hobbies">
+          <li>Menyanyi</li>
+          <li>Main Game</li>
+          <li>Memasak</li>
+        </ul>
+      </div>
+
+      <div class="contact-section">
+        <h2>Kontak</h2>
+        <p>Email: <a href="mailto:efanlisme@gmail.com">efanlisme@gmail.com</a></p>
+        <p>Instagram: <a href="https://instagram.com/efanwicaksono" target="_blank">efanwicaksono</a></p>
+        <p>Behance: <a href="https://www.behance.net/efanwicaksono" target="_blank">efanwicaksono</a></p>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
